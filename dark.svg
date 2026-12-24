@@ -165,7 +165,7 @@
     <line x1="344" y1="116" x2="962" y2="116" stroke="#BBF7D0" stroke-width="1" />
 
     <text x="362" y="169" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="56" font-weight="800" fill="#E6F4F1" letter-spacing="-0.5">Grishma</text>
-    <text x="944" y="162" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" fill="#64748B">@Grishma14-crypto</text>
+    <text x="944" y="162" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" fill="#CBD5E1">@Grishma14-crypto</text>
 
     <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="700" fill="url(#d-accent)">
       <text x="362" y="206">Aspiring Full-Stack Developer · AI/ML &amp; Research</text>
