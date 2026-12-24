@@ -1,49 +1,90 @@
-# Hi, I'm Grishma 👋
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./light.svg"
+  />
+  <img
+    src="./dark.svg"
+    alt="Grishma — Aspiring Full-Stack Developer, AI/ML and Research Enthusiast"
+    width="100%"
+  />
+</picture>
 
-![Location](https://img.shields.io/badge/Pokhara-Nepal-0f172a?style=flat-square)
-![Program](https://img.shields.io/badge/BIM-Tribhuvan%20University-0f766e?style=flat-square)
-![Award](https://img.shields.io/badge/CodeFest%202026-2nd%20Runner--Up-0f172a?style=flat-square)
+<br />
 
-> Aspiring Full-Stack Developer | AI/ML & Research Enthusiast | Continuously learning & building meaningful digital solutions.
+<p align="center">
+  <em>Aspiring Full-Stack Developer | AI/ML &amp; Research Enthusiast | Continuously learning &amp; building meaningful digital solutions.</em>
+</p>
 
-Fifth-semester **Bachelor of Information Management (BIM)** student interested in full-stack web development, databases, and applied AI.
+<p align="center">
+  <img src="https://img.shields.io/badge/Pokhara-Nepal-07111F?style=flat-square" alt="Pokhara, Nepal" />
+  <img src="https://img.shields.io/badge/BIM%205th%20Sem-Tribhuvan%20University-06B6D4?style=flat-square" alt="BIM Tribhuvan University" />
+  <img src="https://img.shields.io/badge/CodeFest%202026-2nd%20Runner--Up-10B981?style=flat-square" alt="CodeFest 2026 Award" />
+</p>
 
-## Featured Project
+---
 
-- **[CleanSpaces (GarbageMS)](https://github.com/Grishma14-crypto/GarbageMS-Hackathon)** — 🏆 **2nd Runner-Up (3rd Place)**, CodeFest 2026 (Gandaki Province Round) by Team SolveX  
-  Civic waste management platform built with **Next.js 14**, **TypeScript**, and **Django**.
+### About / Focus
 
-## Tech Stack
+Fifth-semester **Bachelor of Information Management (BIM)** student at **Tribhuvan University** based in **Pokhara, Nepal**. I build practical full-stack web and database-driven applications while exploring applied AI/ML research.
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-0f766e?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-0f172a?style=for-the-badge&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0f766e?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0f172a?style=for-the-badge)
+- **Full-Stack Web:** Responsive applications with `Next.js 14`, `TypeScript`, `Django`, and `Laravel`
+- **Databases:** Relational modeling, SQL queries, and `MySQL`
+- **Applied AI / ML:** Exploring machine learning research fundamentals and **RAG** workflows
 
-**Frameworks & Tools**  
-![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-0f766e?style=for-the-badge&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-0f172a?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-0f766e?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=white)
+---
 
-## Currently Exploring
+### Featured Project
 
-- Full-stack web development and database-driven applications
-- Applied AI, ML research, and Retrieval-Augmented Generation (**RAG**) workflows
+| Project | Highlights | Stack |
+| :--- | :--- | :--- |
+| **[CleanSpaces (GarbageMS-Hackathon)](https://github.com/Grishma14-crypto/GarbageMS-Hackathon)** | **2nd Runner-Up (3rd Place)**, CodeFest 2026 (Gandaki Province Round) · Team SolveX · Multi-role civic waste management platform | `Next.js 14` `TypeScript` `Django` |
 
+---
+
+### Engineering Stack
+
+- **Languages:** `Python` · `PHP` · `TypeScript` · `SQL`
+- **Frameworks & Databases:** `Next.js 14` · `Django` · `Laravel` · `MySQL`
+- **Tools:** `Git` · `GitHub`
+
+---
+
+### Highlights & Learning
+
+- 🏆 **2nd Runner-Up (3rd Place)** — CodeFest 2026 (Gandaki Province Round), organized by Code for Change Pokhara at Pokhara Engineering College
+- 🎨 **UI/UX Bootcamp** — Attended workshop organized by Evolve IT Hub Nepal Pvt. Ltd. (July 5, 2026)
+
+---
+
+<!-- Optional Contribution Snake — uncomment AFTER running Step 4 below -->
 <!--
-**Grishma14-crypto/Grishma14-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<h2 align="center">GitHub Contributions</h2>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Grishma14-crypto/github-snake/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Grishma14-crypto/github-snake/output/github-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Grishma14-crypto/github-snake/output/github-snake.svg"
+      alt="GitHub Contribution Snake"
+      width="100%"
+    />
+  </picture>
+</p>
 -->
+
+---
+
+### Connect
+
+- **GitHub:** [github.com/Grishma14-crypto](https://github.com/Grishma14-crypto)
