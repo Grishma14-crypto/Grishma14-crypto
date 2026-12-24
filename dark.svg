@@ -169,7 +169,7 @@
 
     <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="700" fill="url(#d-accent)">
       <text x="362" y="206">Aspiring Full-Stack Developer · AI/ML &amp; Research</text>
-      <rect x="912" y="187" width="10" height="22" rx="1" fill="#10B981">
+      <rect x="948" y="187" width="10" height="22" rx="1" fill="#10B981">
         <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
       </rect>
     </g>
