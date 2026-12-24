@@ -193,19 +193,19 @@
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.61s" fill="freeze" />
         <text x="466" y="310" text-anchor="end" fill="#059669" font-weight="700">&gt; EDUCATION</text>
         <text x="476" y="310" fill="#94A3B8">:</text>
-        <text x="490" y="310" fill="#CBD5E1">BIM (5th Semester) · Tribhuvan University</text>
+        <text x="490" y="310" fill="#1F3A36">BIM (5th Semester) · Tribhuvan University</text>
       </g>
       <g>
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.74s" fill="freeze" />
         <text x="466" y="338" text-anchor="end" fill="#059669" font-weight="700">&gt; LOCATION</text>
         <text x="476" y="338" fill="#94A3B8">:</text>
-        <text x="490" y="338" fill="#CBD5E1">Pokhara, Nepal</text>
+        <text x="490" y="338" fill="#1F3A36">Pokhara, Nepal</text>
       </g>
       <g>
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.87s" fill="freeze" />
         <text x="466" y="366" text-anchor="end" fill="#059669" font-weight="700">&gt; FOCUS</text>
         <text x="476" y="366" fill="#94A3B8">:</text>
-        <text x="490" y="366" fill="#CBD5E1">Full-Stack Web · Databases · Applied AI/ML &amp; RAG</text>
+        <text x="490" y="366" fill="#1F3A36">Full-Stack Web · Databases · Applied AI/ML &amp; RAG</text>
       </g>
       <g>
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="1.00s" fill="freeze" />
