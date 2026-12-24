@@ -136,7 +136,7 @@
   <circle cx="858" cy="35" r="4.5" fill="#38BDF8" filter="url(#d-glow)">
     <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite" />
   </circle>
-  <text x="872" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.2" fill="#F1F5F9" fill="#FBBF24">>ONLINE</text>
+  <text x="872" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.2" fill="#F1F5F9">>ONLINE</text>
   <line x1="4" y1="62" x2="976" y2="62" stroke="#BAE6FD" stroke-opacity="0.55" stroke-width="1" />
 
   <g>
