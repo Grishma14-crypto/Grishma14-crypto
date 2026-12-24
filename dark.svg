@@ -8,43 +8,43 @@
 
     <linearGradient id="d-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8">
-        <animate attributeName="stop-color" values="#38BDF8;#22C55E;#059669;#38BDF8" dur="10s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#38BDF8;#38BDF8;#38BDF8;#38BDF8" dur="10s" repeatCount="indefinite" />
       </stop>
-      <stop offset="50%" stop-color="#22C55E">
-        <animate attributeName="stop-color" values="#22C55E;#059669;#38BDF8;#22C55E" dur="10s" repeatCount="indefinite" />
+      <stop offset="50%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#38BDF8;#38BDF8;#38BDF8" dur="10s" repeatCount="indefinite" />
       </stop>
-      <stop offset="100%" stop-color="#059669">
-        <animate attributeName="stop-color" values="#059669;#38BDF8;#22C55E;#059669" dur="10s" repeatCount="indefinite" />
+      <stop offset="100%" stop-color="#38BDF8">
+        <animate attributeName="stop-color" values="#38BDF8;#38BDF8;#38BDF8;#38BDF8" dur="10s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
 
     <linearGradient id="d-border" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.9">
-        <animate attributeName="stop-color" values="#86EFAC;#38BDF8;#86EFAC" dur="12s" repeatCount="indefinite" />
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.9">
+        <animate attributeName="stop-color" values="#BAE6FD;#38BDF8;#BAE6FD" dur="12s" repeatCount="indefinite" />
       </stop>
-      <stop offset="50%" stop-color="#4ADE80" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.65" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.85">
-        <animate attributeName="stop-color" values="#38BDF8;#86EFAC;#38BDF8" dur="12s" repeatCount="indefinite" />
+        <animate attributeName="stop-color" values="#38BDF8;#BAE6FD;#38BDF8" dur="12s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
 
     <radialGradient id="d-orb1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#86EFAC" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#86EFAC" stop-opacity="0" />
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="d-orb2" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.24" />
       <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="d-orb3" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.3" />
-      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0" />
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0" />
     </radialGradient>
 
     <linearGradient id="d-scan" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#22C55E" stop-opacity="0" />
-      <stop offset="50%" stop-color="#22C55E" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#22C55E" stop-opacity="0" />
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
 
     <linearGradient id="d-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -105,7 +105,7 @@
       <animate attributeName="cx" values="640;685;640" dur="18s" repeatCount="indefinite" />
     </circle>
 
-    <g fill="#22C55E">
+    <g fill="#38BDF8">
       <circle cx="110" cy="110" r="1.6" opacity="0.3">
         <animate attributeName="cy" values="110;88;110" dur="9s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="0.15;0.45;0.15" dur="9s" repeatCount="indefinite" />
@@ -113,7 +113,7 @@
       <circle cx="338" cy="540" r="1.4" opacity="0.28" fill="#38BDF8">
         <animate attributeName="cy" values="540;514;540" dur="11s" repeatCount="indefinite" />
       </circle>
-      <circle cx="560" cy="92" r="1.5" opacity="0.25" fill="#059669">
+      <circle cx="560" cy="92" r="1.5" opacity="0.25" fill="#38BDF8">
         <animate attributeName="cy" values="92;114;92" dur="10s" repeatCount="indefinite" />
       </circle>
       <circle cx="910" cy="300" r="1.7" opacity="0.28">
@@ -132,15 +132,15 @@
 
   <rect x="4" y="4" width="972" height="612" rx="18" fill="none" stroke="url(#d-border)" stroke-width="1.6" />
 
-  <rect x="836" y="18" width="124" height="34" rx="17" fill="#132A24" stroke="#4ADE80" stroke-width="1.1" />
-  <circle cx="858" cy="35" r="4.5" fill="#16A34A" filter="url(#d-glow)">
+  <rect x="836" y="18" width="124" height="34" rx="17" fill="#132A24" stroke="#7DD3FC" stroke-width="1.1" />
+  <circle cx="858" cy="35" r="4.5" fill="#38BDF8" filter="url(#d-glow)">
     <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite" />
   </circle>
-  <text x="872" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.2" fill="#38BDF8" fill="#FBBF24">>ONLINE</text>
-  <line x1="4" y1="62" x2="976" y2="62" stroke="#86EFAC" stroke-opacity="0.55" stroke-width="1" />
+  <text x="872" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.2" fill="#F1F5F9" fill="#FBBF24">>ONLINE</text>
+  <line x1="4" y1="62" x2="976" y2="62" stroke="#BAE6FD" stroke-opacity="0.55" stroke-width="1" />
 
   <g>
-    <rect x="18" y="76" width="312" height="526" rx="14" fill="#0D1317" fill-opacity="0.82" stroke="#86EFAC" stroke-width="1.2" />
+    <rect x="18" y="76" width="312" height="526" rx="14" fill="#0D1317" fill-opacity="0.82" stroke="#BAE6FD" stroke-width="1.2" />
     <text x="34" y="102" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.5" fill="#F1F5F9">VISUAL.MAP</text>
     <line x1="18" y1="116" x2="330" y2="116" stroke="#BBF7D0" stroke-width="1" />
 
@@ -152,7 +152,7 @@
         <animateTransform attributeName="transform" type="translate" values="0 -28;0 346;0 -28" dur="7s" repeatCount="indefinite" />
       </rect>
     </g>
-    <rect x="28" y="130" width="292" height="346" rx="10" fill="none" stroke="#86EFAC" stroke-width="1.2" />
+    <rect x="28" y="130" width="292" height="346" rx="10" fill="none" stroke="#BAE6FD" stroke-width="1.2" />
 
     <text x="174" y="512" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15.5" font-weight="700" letter-spacing="1.0" fill="#F1F5F9">[ FULL-STACK · AI/ML ]<animate attributeName="opacity" values="1;1;0.6;1" keyTimes="0;0.92;0.95;1" dur="9s" repeatCount="indefinite" /></text>
     <text x="174" y="544" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="700" fill="#E6F4F1">Code · Data · Research</text>
@@ -160,7 +160,7 @@
   </g>
 
   <g>
-    <rect x="344" y="76" width="618" height="526" rx="14" fill="#0D1317" fill-opacity="0.82" stroke="#86EFAC" stroke-width="1.2" />
+    <rect x="344" y="76" width="618" height="526" rx="14" fill="#0D1317" fill-opacity="0.82" stroke="#BAE6FD" stroke-width="1.2" />
     <text x="366" y="102" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.5" fill="#F1F5F9">SYSTEM.INFO</text>
     <line x1="344" y1="116" x2="962" y2="116" stroke="#BBF7D0" stroke-width="1" />
 
@@ -211,7 +211,7 @@
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="1.00s" fill="freeze" />
         <text x="466" y="394" text-anchor="end" fill="#F1F5F9" font-weight="700">&gt; AWARD</text>
         <text x="476" y="394" fill="#94A3B8">:</text>
-        <text x="490" y="394" fill="#38BDF8" font-weight="700">2nd Runner-Up · <tspan fill="#FBBF24">CodeFest 2026 (Gandaki Province)</tspan></text>
+        <text x="490" y="394" fill="#F1F5F9" font-weight="700">2nd Runner-Up · <tspan fill="#FBBF24">CodeFest 2026 (Gandaki Province)</tspan></text>
       </g>
     </g>
 
@@ -221,57 +221,57 @@
     <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="600" fill="#E6F4F1">
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="5.2s" repeatCount="indefinite" />
-        <rect x="366" y="432" width="104" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
+        <rect x="366" y="432" width="104" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
         <circle cx="384" cy="449" r="4" fill="#38BDF8" />
         <text x="398" y="454">Python</text>
       </g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="6.1s" repeatCount="indefinite" />
-        <rect x="480" y="432" width="76" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
-        <circle cx="498" cy="449" r="4" fill="#22C55E" />
+        <rect x="480" y="432" width="76" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
+        <circle cx="498" cy="449" r="4" fill="#38BDF8" />
         <text x="512" y="454">PHP</text>
       </g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="5.6s" repeatCount="indefinite" />
-        <rect x="566" y="432" width="140" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
-        <circle cx="584" cy="449" r="4" fill="#059669" />
+        <rect x="566" y="432" width="140" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
+        <circle cx="584" cy="449" r="4" fill="#38BDF8" />
         <text x="598" y="454">TypeScript</text>
       </g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="6.4s" repeatCount="indefinite" />
-        <rect x="716" y="432" width="76" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
-        <circle cx="734" cy="449" r="4" fill="#16A34A" />
+        <rect x="716" y="432" width="76" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
+        <circle cx="734" cy="449" r="4" fill="#38BDF8" />
         <text x="748" y="454">SQL</text>
       </g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="5.9s" repeatCount="indefinite" />
-        <rect x="802" y="432" width="140" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
+        <rect x="802" y="432" width="140" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
         <circle cx="820" cy="449" r="4" fill="#38BDF8" />
         <text x="834" y="454">Next.js 14</text>
       </g>
 
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="6.3s" repeatCount="indefinite" />
-        <rect x="366" y="476" width="106" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
+        <rect x="366" y="476" width="106" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
         <circle cx="384" cy="493" r="4" fill="#38BDF8" />
         <text x="398" y="498">Django</text>
       </g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="5.5s" repeatCount="indefinite" />
-        <rect x="482" y="476" width="114" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
-        <circle cx="500" cy="493" r="4" fill="#22C55E" />
+        <rect x="482" y="476" width="114" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
+        <circle cx="500" cy="493" r="4" fill="#38BDF8" />
         <text x="514" y="498">Laravel</text>
       </g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="6.7s" repeatCount="indefinite" />
-        <rect x="606" y="476" width="98" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
-        <circle cx="624" cy="493" r="4" fill="#059669" />
+        <rect x="606" y="476" width="98" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
+        <circle cx="624" cy="493" r="4" fill="#38BDF8" />
         <text x="638" y="498">MySQL</text>
       </g>
       <g>
         <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="5.4s" repeatCount="indefinite" />
-        <rect x="714" y="476" width="76" height="34" rx="17" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
-        <circle cx="732" cy="493" r="4" fill="#16A34A" />
+        <rect x="714" y="476" width="76" height="34" rx="17" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
+        <circle cx="732" cy="493" r="4" fill="#38BDF8" />
         <text x="746" y="498">Git</text>
       </g>
     </g>
@@ -279,11 +279,11 @@
     <text x="366" y="530" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.6" fill="#94A3B8">SELECTED PROJECT</text>
     <line x1="538" y1="525" x2="944" y2="525" stroke="#BBF7D0" stroke-width="1" />
 
-    <rect x="366" y="538" width="578" height="52" rx="12" fill="#0F1C1A" stroke="#86EFAC" stroke-width="1.2" />
-    <circle cx="386" cy="564" r="4.5" fill="#16A34A" filter="url(#d-glow)" />
+    <rect x="366" y="538" width="578" height="52" rx="12" fill="#0F1C1A" stroke="#BAE6FD" stroke-width="1.2" />
+    <circle cx="386" cy="564" r="4.5" fill="#38BDF8" filter="url(#d-glow)" />
     <text x="402" y="559" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="17" font-weight="700" fill="#E6F4F1">CleanSpaces (GarbageMS-Hackathon)</text>
     <text x="402" y="578" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13.5" fill="#94A3B8">Multi-role civic waste · Next.js 14, TS, Django</text>
-    <rect x="774" y="551" width="156" height="26" rx="13" fill="#132A24" stroke="#4ADE80" stroke-width="1.1" />
-    <text x="852" y="568" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#38BDF8">Team SolveX · 3rd</text>
+    <rect x="774" y="551" width="156" height="26" rx="13" fill="#132A24" stroke="#7DD3FC" stroke-width="1.1" />
+    <text x="852" y="568" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#F1F5F9">Team SolveX · 3rd</text>
   </g>
 </svg>
