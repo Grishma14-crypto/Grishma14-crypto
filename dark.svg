@@ -159,8 +159,8 @@
     </g>
     <rect x="28" y="130" width="292" height="346" rx="10" fill="none" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1" />
 
-    <text x="174" y="512" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="1.0" fill="#22D3EE">[ FULL-STACK Â· AI/ML ]<animate attributeName="opacity" values="1;1;0.6;1" keyTimes="0;0.92;0.95;1" dur="9s" repeatCount="indefinite" /></text>
-    <text x="174" y="544" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" font-weight="700" fill="#F8FAFC">Code Â· Data Â· Research</text>
+    <text x="174" y="512" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="1.0" fill="#22D3EE">[ FULL-STACK · AI/ML ]<animate attributeName="opacity" values="1;1;0.6;1" keyTimes="0;0.92;0.95;1" dur="9s" repeatCount="indefinite" /></text>
+    <text x="174" y="544" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" font-weight="700" fill="#F8FAFC">Code · Data · Research</text>
     <text x="174" y="572" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5" fill="#94A3B8">Building meaningful digital solutions</text>
   </g>
 
@@ -176,7 +176,7 @@
     <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="700" fill="url(#d-accent)">
       <text x="362" y="206" clip-path="url(#d-role1-clip)">Aspiring Full-Stack Developer<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.30;0.333;1" dur="12s" repeatCount="indefinite" /></text>
       <text x="362" y="206" opacity="0" clip-path="url(#d-role2-clip)">AI/ML &amp; Research Enthusiast<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.333;0.633;0.666;1" dur="12s" repeatCount="indefinite" /></text>
-      <text x="362" y="206" opacity="0" clip-path="url(#d-role3-clip)">BIM Student Â· Tribhuvan Univ.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.663;0.666;0.966;0.995;1" dur="12s" repeatCount="indefinite" /></text>
+      <text x="362" y="206" opacity="0" clip-path="url(#d-role3-clip)">BIM Student · Tribhuvan Univ.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.663;0.666;0.966;0.995;1" dur="12s" repeatCount="indefinite" /></text>
       <rect x="758" y="186" width="11" height="23" rx="1" fill="#22D3EE">
         <animate attributeName="x" values="364;758;758;364;364;732;732;364;364;758;758;364" keyTimes="0;0.14;0.30;0.333;0.334;0.473;0.633;0.666;0.667;0.806;0.966;1" dur="12s" repeatCount="indefinite" />
         <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite" />
@@ -202,7 +202,7 @@
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.61s" fill="freeze" />
         <text x="466" y="310" text-anchor="end" fill="#22D3EE" font-weight="700">&gt; EDUCATION</text>
         <text x="476" y="310" fill="#475569">:</text>
-        <text x="490" y="310" fill="#E2E8F0">BIM (5th Semester) Â· Tribhuvan University</text>
+        <text x="490" y="310" fill="#E2E8F0">BIM (5th Semester) · Tribhuvan University</text>
       </g>
       <g>
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.74s" fill="freeze" />
@@ -214,13 +214,13 @@
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="0.87s" fill="freeze" />
         <text x="466" y="366" text-anchor="end" fill="#22D3EE" font-weight="700">&gt; FOCUS</text>
         <text x="476" y="366" fill="#475569">:</text>
-        <text x="490" y="366" fill="#E2E8F0">Full-Stack Web Â· Databases Â· Applied AI/ML &amp; RAG</text>
+        <text x="490" y="366" fill="#E2E8F0">Full-Stack Web · Databases · Applied AI/ML &amp; RAG</text>
       </g>
       <g>
         <animate attributeName="opacity" values="0;1" dur="0.35s" begin="1.00s" fill="freeze" />
         <text x="466" y="394" text-anchor="end" fill="#22D3EE" font-weight="700">&gt; AWARD</text>
         <text x="476" y="394" fill="#475569">:</text>
-        <text x="490" y="394" fill="#34D399" font-weight="600">2nd Runner-Up Â· CodeFest 2026 (Gandaki Province)</text>
+        <text x="490" y="394" fill="#34D399" font-weight="600">2nd Runner-Up · CodeFest 2026 (Gandaki Province)</text>
       </g>
     </g>
 
@@ -291,8 +291,8 @@
     <rect x="366" y="538" width="578" height="52" rx="12" fill="#030712" fill-opacity="0.5" stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1.2" />
     <circle cx="386" cy="564" r="4.5" fill="#10B981" filter="url(#d-glow)" />
     <text x="402" y="559" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15.5" font-weight="700" fill="#F8FAFC">CleanSpaces (GarbageMS-Hackathon)</text>
-    <text x="402" y="578" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94A3B8">Multi-role civic waste Â· Next.js 14, TS, Django</text>
+    <text x="402" y="578" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94A3B8">Multi-role civic waste · Next.js 14, TS, Django</text>
     <rect x="774" y="551" width="156" height="26" rx="13" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.1" />
-    <text x="852" y="568" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#34D399">Team SolveX Â· 3rd</text>
+    <text x="852" y="568" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#34D399">Team SolveX · 3rd</text>
   </g>
 </svg>
